@@ -384,7 +384,7 @@ class SystemGPGEnvironment:
                 assert sig_list
                 spl = line.split(b' ', 2)
                 if spl[1] in (b'TRUST_MARGINAL',
-                              b'TRUST_FULL',
+                              b'TRUST_FULLY',
                               b'TRUST_ULTIMATE'):
                     sig_list[-1].trusted_sig = True
             elif line.startswith(b"[GNUPG:] KEYEXPIRED"):
